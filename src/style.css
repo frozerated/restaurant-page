@@ -34,7 +34,16 @@ header button:hover{
     background-color: var(--nav-hover);
 }
 
+body{
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    
+}
+
 .main-container{
     display: grid;
     grid-template-columns: 1fr 1fr;   
+    flex: 1 ;
 }
