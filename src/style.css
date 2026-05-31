@@ -1,3 +1,8 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
 :root {
     --bg-main: #F5EBD7;
     --header-bg: #4A2C2A;
@@ -6,6 +11,7 @@
     --text-header: #FFF8F0;
     --text-sub: #7A6258;
 }
+
 
 .main-container{
     display: grid;
