@@ -47,3 +47,10 @@ body{
     grid-template-columns: 1fr 1fr;   
     flex: 1 ;
 }
+
+.left-side{
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
