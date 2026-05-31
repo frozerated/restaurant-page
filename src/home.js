@@ -1,0 +1,37 @@
+
+export const home = ()=>{
+
+    let mainContainer = document.getElementById('content');
+
+    let leftSide = document.createElement('div');
+    leftSide.className = "leftSide"
+    mainContainer.append(leftSide);
+
+
+    let header = document.createElement('h1');
+    header.textContent = "Lutong Pighati";
+    header.className = "header"
+    leftSide.appendChild(header);
+
+    let subText = document.createElement('p');
+    subText.textContent = "Unlike some people, our food stays with you";
+    subText.className = "subtext";
+    leftSide.appendChild(subText);
+    
+    let location = document.createElement('p');
+    location.innerHTML = "Visit us at: <span>#143 Kanto ng Nakaraan </span>"
+    location.className = "location"
+    leftSide.appendChild(location);
+
+    let menuButton = document.createElement('button');
+    menuButton.textContent = "View Menu"
+    menuButton.className = "menu"
+    leftSide.appendChild(menuButton);
+
+
+    let orderButton = document.createElement('button');
+    orderButton.textContent = "Order Now"
+    orderButton.className = "order"
+    leftSide.appendChild(orderButton);    
+
+}
