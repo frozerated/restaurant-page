@@ -4,7 +4,7 @@ export const home = ()=>{
     let mainContainer = document.getElementById('content');
 
     let leftSide = document.createElement('div');
-    leftSide.className = "leftSide"
+    leftSide.className = "left-side"
     mainContainer.append(leftSide);
 
 
@@ -23,16 +23,20 @@ export const home = ()=>{
     location.className = "location"
     leftSide.appendChild(location);
 
+    let actionsDiv = document.createElement('div');
+    actionsDiv.className = "actionsDiv";
+    leftSide.appendChild(actionsDiv);
+
     let menuButton = document.createElement('button');
     menuButton.textContent = "View Menu"
     menuButton.className = "menu"
-    leftSide.appendChild(menuButton);
+    actionsDiv.appendChild(menuButton);
 
 
     let orderButton = document.createElement('button');
     orderButton.textContent = "Order Now"
     orderButton.className = "order"
-    leftSide.appendChild(orderButton);    
+    actionsDiv.appendChild(orderButton);    
 
 
     let rightSide = document.createElement('div');
