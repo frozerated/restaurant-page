@@ -34,4 +34,15 @@ export const home = ()=>{
     orderButton.className = "order"
     leftSide.appendChild(orderButton);    
 
+
+    let rightSide = document.createElement('div');
+    rightSide.style.backgroundColor = 'gray';
+    rightSide.style.border = "2px solid black"
+    mainContainer.appendChild(rightSide);
+
+    let tagline = document.createElement('p');
+    tagline.textContent = "Serving comfort, one unforgettable plate at a time.";
+    tagline.className = "tagline" ;
+    rightSide.appendChild(tagline);
+
 }
