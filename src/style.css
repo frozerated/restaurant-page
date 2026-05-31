@@ -10,8 +10,29 @@
     --text-main: #2E1F1C;
     --text-header: #FFF8F0;
     --text-sub: #7A6258;
+
+    --nav-button-bg: #d9ae7a;
+    --nav-hover: #D8A25E;
+    --nav-active: #A44A3F;
 }
 
+header{
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    background-color: var(--header-bg);
+}
+
+header button{
+    padding:6px 24px;
+    margin-right: 12px;
+    border-radius: 8px;
+    background-color: var(--nav-button-bg);
+    color: var(--text-main);
+}
+header button:hover{
+    background-color: var(--nav-hover);
+}
 
 .main-container{
     display: grid;
