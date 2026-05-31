@@ -10,10 +10,14 @@
     --text-main: #2E1F1C;
     --text-header: #FFF8F0;
     --text-sub: #7A6258;
+    --text-inverse: #FFF8F0;       
 
     --nav-button-bg: #d9ae7a;
-    --nav-hover: #D8A25E;
+    --nav-hover: #c29156;
     --nav-active: #A44A3F;
+
+    --btn-primary-bg: #A44A3F;    
+    --btn-primary-hover: #8C3E35;    
 }
 
 header{
@@ -21,14 +25,21 @@ header{
     justify-content: center;
     padding: 12px 0;
     background-color: var(--header-bg);
+
 }
 
-header button{
-    padding:6px 24px;
+button{
+    padding:8px 24px;
     margin-right: 12px;
     border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+}
+
+nav button{
     background-color: var(--nav-button-bg);
     color: var(--text-main);
+
 }
 header button:hover{
     background-color: var(--nav-hover);
@@ -49,8 +60,37 @@ body{
 }
 
 .left-side{
-    padding: 24px;
+    padding-top: 64px;
     display: flex;
     flex-direction: column;
-    gap: 7px;
+    gap: 12px;
+    align-items: center;
+    font-size: 1.45rem;
+}
+
+.left-side h1{
+    font-size: 4.5rem;
+    color: var(--text-main);
+}
+
+.subtext, .location{
+    color: var(--text-sub);
+}
+
+.subtext{
+    font-style: italic;
+}
+.location span{
+    text-decoration:underline;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.left-side .actionsDiv button{
+    background-color:var(--btn-primary-bg);
+    color: var(--text-inverse);
+
+}
+.actionsDiv button:hover{
+    background-color: var(--btn-primary-hover);
 }
