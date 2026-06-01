@@ -141,3 +141,19 @@ body {
     display: flex;
     gap:12px;
 }
+
+.menuContainer > .food{
+    width: 200px;
+    height: 125px;
+    background-color:#D8A25E;
+}
+
+.menuContainer{
+    grid-row: 2;
+}
+
+.categoryContainer{
+    border: 2px solid black;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
