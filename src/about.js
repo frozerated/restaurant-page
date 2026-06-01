@@ -1,6 +1,6 @@
 export const about = (mainContainer) =>{
 
-    mainContainer.classList = "main-container"
+    mainContainer.classList = "main-container about"
     let header = document.createElement('h1');
     header.textContent = "A Taste Worth Remembering";
     mainContainer.appendChild(header);
