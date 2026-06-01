@@ -74,11 +74,30 @@ export const menu = (mainContainer) =>{
 
     foods.forEach((food) =>{
         const categoryDiv = document.createElement('div');
-        categoryDiv.classList =`${food.category}`;
+        categoryDiv.classList ='categoryContainer';
         let header = document.createElement('h2');
         header.textContent = `${food.header}`;
+        const menuContainer = document.createElement('div');
+        menuContainer.classList="menuContainer";
+        categoryDiv.appendChild(menuContainer);
         categoryDiv.appendChild(header);
         mainContainer.appendChild(categoryDiv);
+
+
+        food.items.forEach((item) => {
+            const foodContainer = document.createElement('div');
+            const foodButton = document.createElement('button');
+            foodButton.classList = "food"
+            const title = document.createElement('p');
+            title.textContent = `${item.name}`;
+
+            foodButton.textContent = `${item.desc}`
+            foodContainer.appendChild(foodButton);
+            foodContainer.appendChild(title)
+            menuContainer.appendChild(foodContainer);
+            
+        })
+        
 
 
     });
