@@ -1,8 +1,7 @@
 
-export const home = ()=>{
+export const home = (mainContainer)=>{
 
-    let mainContainer = document.getElementById('content');
-
+    mainContainer.classList = "main-container home"
     let leftSide = document.createElement('div');
     leftSide.className = "left-side"
     mainContainer.append(leftSide);
