@@ -142,20 +142,38 @@ body {
     gap:12px;
 }
 
-.menuContainer > .food{
+
+/* MENU */
+.menuContainer .food{
     width: 200px;
     height: 125px;
     background-color:#D8A25E;
+    margin-bottom: 6px;
+    margin-right: 0px;
+    font-size: 0;
+}
+
+.menuContainer .food:hover{
+    width: 210px;
+    background-color: #d8a15eb8;
+    font-size: 1rem;
 }
 
 .menuContainer{
     grid-row: 2;
+    display: flex;
+    gap:20px;
+    text-align: center;
+    text-decoration: dotted;
 }
 
 .categoryContainer{
-    text-decoration: underline;
     display: grid;
     grid-template-rows: auto 1fr;
     gap:10px;
     margin:24px 32px;
+}
+
+.categoryContainer h2{
+    text-decoration: underline;
 }
