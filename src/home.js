@@ -41,7 +41,8 @@ export const home = ()=>{
 
     let rightSide = document.createElement('div');
     rightSide.style.backgroundColor = 'gray';
-    rightSide.style.border = "2px solid black"
+    // rightSide.style.border = "2px solid black"
+    rightSide.className = "right-side"
     mainContainer.appendChild(rightSide);
 
     let tagline = document.createElement('p');
