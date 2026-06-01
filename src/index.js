@@ -1,6 +1,7 @@
 import "./style.css"
 import {home} from "./home.js"
 import { about } from "./about.js";
+import { menu } from "./menu.js";
 
 
 let navButtons = document.querySelectorAll('.navButton');
@@ -19,13 +20,13 @@ function changePage(e){
 
     switch (page) {
         case 'home':
-            home();
+            home(mainContainer);
             break;
         case 'about':
             about(mainContainer);
             break;
         case 'menu':
-            console.log('menu')
+            menu(mainContainer);
         default:
             break;
     }
