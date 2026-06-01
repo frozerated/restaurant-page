@@ -54,22 +54,31 @@ export const menu = (mainContainer) =>{
 
     const foods = [
         {
+            header: 'Paboritong Alaala (Signature Meals)',
             category: 'signatureMeals',
             items: signatureMeals
         },
         {
+            header: 'Yakap ng Sabaw (Soups)',
             category:'soupMeals',
             items:soupMeals,
         },
         {
+            header: 'Panghimagas at Inumin ng Damdamin' + 
+            '(Dessert and Beverages)',
             category: 'dessertBeverages',
             items:dessertBeverages,
         },
     ];
 
+
+    foods.forEach((food) =>{
+        const foodDiv = document.createElement('div');
+        foodDiv.classList =`${food.category}`;
+        let header = document.createElement('h2');
+        header.textContent = `${food.header}`;
+        foodDiv.appendChild(header);
+        mainContainer.appendChild(foodDiv);
+
+    });
 }
-
-
-//Loop through each category of food
-//append on their own div (div id is their category)
-//
