@@ -130,11 +130,13 @@ body {
     display: flex;
     flex-direction: column;
     gap:24px;
-    justify-content: center;
     align-self: center;
     align-items: center;
     text-align: center;
     width: 75ch;
+}
+.main-container.about, .main-container.menu{
+    margin-top: 20px;
 }
 
 .products{
