@@ -159,6 +159,10 @@ body {
     font-size: 1rem;
 }
 
+.main-container.menu > h1,  .main-container.menu >p{
+    text-align: center;
+}
+
 .menuContainer{
     grid-row: 2;
     display: flex;
