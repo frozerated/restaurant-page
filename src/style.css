@@ -153,7 +153,9 @@ body {
 }
 
 .categoryContainer{
-    border: 2px solid black;
+    text-decoration: underline;
     display: grid;
     grid-template-rows: auto 1fr;
+    gap:10px;
+    margin:24px 32px;
 }
