@@ -1,5 +1,13 @@
 export const menu = (mainContainer) =>{
     mainContainer.classList = "main-container menu";
+    const header = document.createElement('h1');
+    header.textContent = 'Menu';
+    const subText = document.createElement('p');
+    subText.textContent = 'Hover to view product description';
+
+    mainContainer.appendChild(header)
+    mainContainer.appendChild(subText)
+    
     const signatureMeals = [
         {
             name: 'Adobong Gunita',
